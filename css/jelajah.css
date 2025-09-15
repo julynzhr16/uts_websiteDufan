@@ -1,0 +1,193 @@
+/* Styling latar belakang halaman */
+body {
+    background: linear-gradient(to right, #d8bfd8, #b0e0e6); /* Ungu pastel ke biru pastel */
+    font-family: 'Times New Roman', Times, serif
+    animation: fadeInBody 1.5s ease-in-out;
+}
+
+@keyframes fadeInBody {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Gaya Navbar */
+.navbar {
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.4s;
+}
+
+.navbar:hover {
+    background-color: #cfe2f3;
+}
+
+/* Gaya Dropdown */
+.dropdown-menu {
+    min-width: 200px;
+    animation: dropdownFadeIn 0.4s ease-in-out;
+}
+
+@keyframes dropdownFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dropdown-item:hover {
+    background-color: #007bff;
+    color: white;
+    transform: translateX(5px);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Gaya Section */
+.content-section {
+    padding: 50px 0;
+    animation: contentSlideUp 1.2s ease-in-out;
+}
+
+@keyframes contentSlideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Navbar Styling */
+.navbar {
+    background: #d9e4ff; /* Biru muda yang lembut */
+    padding: 15px;
+    border-bottom: 3px solid #b0b9c6; /* Abu muda */
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: #495867; /* Abu tua */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.navbar-nav .nav-link {
+    font-size: 18px;
+    color: #333;
+    padding: 10px 15px;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: all 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    background: #b0b9c6; /* Abu muda dengan kontras lembut */
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transform: translateY(-3px);
+}
+
+.wahana-section {
+    padding: 4rem 0;
+    background-color: #f3f3f3;
+}
+
+.wahana-item {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 1.5rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: wahanaFadeIn 1s ease-in-out;
+}
+
+@keyframes wahanaFadeIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.wahana-item:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+.wahana-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.wahana-title {
+    font-size: 1.5rem;
+    color: #007bff;
+    margin-top: 1rem;
+    transition: color 0.3s;
+}
+
+.wahana-title:hover {
+    color: #0056b3;
+}
+
+.wahana-desc {
+    font-size: 1rem;
+    color: #555;
+    margin-top: 0.5rem;
+}
+
+/* Styling aktif untuk menu */
+.navbar-nav .nav-link.active {
+    background: #afc0db; /* Warna biru muda yang lebih kuat */
+    color: white;
+    font-weight: bold;
+}
+
+/* Untuk navbar burger (responsive) */
+.navbar-toggler {
+    background: #495867;
+    border: none;
+    animation: fadeInBurger 0.5s ease-in-out;
+}
+
+@keyframes fadeInBurger {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .navbar {
+        text-align: center;
+    }
+
+    .navbar-nav {
+        flex-direction: column;
+    }
+
+    .navbar-nav .nav-link {
+        margin-bottom: 10px;
+    }
+}

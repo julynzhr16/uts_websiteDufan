@@ -1,0 +1,93 @@
+/* Styling latar belakang halaman */
+body {
+    background: linear-gradient(to right, #d8bfd8, #b0e0e6); /* Ungu pastel ke biru pastel */
+    font-family: 'Poppins', sans-serif; /* Font lebih modern */
+}
+
+/* Styling Navbar Menu */
+.navbar {
+    background: #e3f2fd; /* Biru pastel yang lembut */
+    padding: 15px;
+    border-bottom: 3px solid #d6e0f5; /* Abu pastel */
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: #5d6770; /* Abu soft */
+    font-family: 'Merriweather', serif;
+}
+
+.navbar-nav .nav-link {
+    font-size: 18px;
+    color: #5d6770; /* Abu soft */
+    padding: 10px 15px;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: all 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    background: #cfe2f3; /* Biru pastel dengan kontras lembut */
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Styling kartu utama */
+.card {
+    background: #ffffff; /* Warna latar belakang putih */
+    border-radius: 12px; /* Membuat sudut lebih halus */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.05); /* Bayangan lebih soft */
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek hover pada kartu */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.08); /* Lebih soft */
+    background: #f8f9fa; /* Warna latar belakang sedikit lebih terang */
+}
+
+/* Styling tombol beli tiket */
+.beli-tiket {
+    display: block;
+    width: 100%;
+    max-width: 200px;
+    margin: 20px auto;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: #ffccbc; /* Peach pastel */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    text-align: center;
+}
+
+/* Efek hover pada tombol */
+.beli-tiket:hover {
+    background: #ffb3a7; /* Peach pastel lebih gelap */
+    transform: scale(1.05);
+}
+
+/* Efek klik pada tombol */
+.beli-tiket:active {
+    background: #b0b9c6; /* Abu pastel saat diklik */
+    transform: scale(0.95);
+}
+
+/* Responsif untuk tampilan mobile */
+@media (max-width: 768px) {
+    .card {
+        padding: 15px;
+    }
+    
+    .beli-tiket {
+        width: 90%;
+        max-width: none;
+    }
+}

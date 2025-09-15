@@ -1,0 +1,173 @@
+<html>
+    <head>
+        <title>Jelajah Sea World</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/jelajah.css">
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="js/script.js"></script>
+    </head>
+    <body>
+
+    <!-- Audio -->
+    <audio autoplay loop>
+        <source src="img/Dufan.mp3" type="audio/mp3">        </audio>
+    <!-- Navbar -->
+     
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#">Ancol</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tiket.html">Tiket</a></li>
+
+                    <!-- Dropdown Jelajah Ancol -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="jelajahDropdown" role="button">
+                            Jelajah
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="jelajahDropdown">
+                            <li><a class="dropdown-item" href="JelajahAncol.html">Ancol</a></li>
+                            <li><a class="dropdown-item" href="JelajahDufan.html">Dufan</a></li>
+                            <li><a class="dropdown-item" href="JelajahSeaWorld.html">Sea World</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="about.html">Tentang Kami</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Content Section -->
+    <section class="content-section">
+        <div class="container">
+            <h2>Jelajah Sea World</h2>
+            <p>Jelajahi keindahan dunia bawah laut di Sea World Ancol, akuarium raksasa yang penuh keajaiban!</p>
+            <div class="row">
+                <div class="col-md-6 text-center">
+                    <img src="img/LogoSeaworld.png" alt="Sea World Ancol" height="300" width="420" img-fluid">
+                    <br><br>
+                    <a href="tiket.html" class="btn btn-primary">Beli Tiket</a>
+                </div>
+                <div class="col-md-6">
+                    <h3>Sea World Ancol</h3>
+                    <p>Sea World Ancol adalah kawasan hiburan edukatif yang mengusung tiga misi utama: Pendidikan, Konservasi, dan Hiburan. Tempat ini menampilkan sekitar 18.800 biota air tawar dan laut yang terdiri dari 186 jenis ikan, avertebrata, dan reptil dalam 28 display, termasuk akuarium dan kolam terbuka.</p><br>
+                    <p>Setiap tampilan akuarium atau wahana memiliki tema khusus untuk memberikan nuansa tersendiri dalam pesan yang disampaikannya, selain itu untuk menambah pengetahuan mengenai biota yang ditampilkan maka dilengkapi juga dengan label berisi informasi mengenai biota baik secara biologis maupun keunikannya.</p><br>
+                    <p>Setiap wahana memiliki tema khusus dan dilengkapi informasi edukatif mengenai biota yang dipamerkan. Pengunjung dapat menikmati berbagai atraksi seperti Feeding Show, aksi penyelam, Kolam Sentuh, serta museum yang menampilkan hewan laut dalam, termasuk ikan purba Coelacanth.<br></p>
+                    <p>Sea World Ancol terus berinovasi dalam menghadirkan edukasi dan hiburan bertema dunia laut untuk masyarakat Indonesia.</p>
+                    <hr>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wahana Section -->
+<section class="wahana-section">
+    <div class="container">
+        <h2 class="text-center mb-5"><b>Spot Favorit Pengunjung</b></h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="wahana-item">
+                    <img src="img/lumbalumba.jpg" alt="Lumba-Lumba SeaWorld" class="wahana-image">
+                    <h3 class="wahana-title">Lumba-Lumba SeaWorld</h3>
+                    <p class="wahana-desc">Saksikan atraksi menarik lumba-lumba yang menggemaskan di SeaWorld. Pengalaman edukatif yang cocok untuk keluarga.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="wahana-item">
+                    <img src="img/istanapenguin.jpg" alt="Istana Pinguin SeaWorld" class="wahana-image">
+                    <h3 class="wahana-title">Istana Pinguin SeaWorld</h3>
+                    <p class="wahana-desc">Temui koloni pinguin yang hidup di habitat buatan dengan suasana dingin seperti kutub di SeaWorld.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="wahana-item">
+                    <img src="img/sharkaquarium.jpg" alt="Shark Aquarium SeaWorld" class="wahana-image">
+                    <h3 class="wahana-title">Shark Aquarium SeaWorld</h3>
+                    <p class="wahana-desc">Rasakan sensasi menyaksikan hiu dari dekat di Shark Aquarium yang menjadi salah satu atraksi utama SeaWorld.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Google Maps -->
+    <section class="map-section">
+        <h2 class="text-center my-4">Lokasi Seaworld</h2>
+        <div class="container d-flex justify-content-center">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31730.524985736757!2d106.82952039999999!3d-6.1254307!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f55b0996b4c1%3A0x7e82cd23aefaf891!2sAncol%20Taman%20Impian!5e0!3m2!1sen!2sid!4v1707731087209!5m2!1sen!2sid" 
+                width="100%" 
+                height="500" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+    <br>
+
+    <!-- Jam Operasional -->
+  
+ <div class="operational-hours mt-5 p-4 bg-light border rounded text-center">
+    <h4>Jam Operasional</h4>
+    <p>Senin 10.00 - 18.00</p>
+    <p>Rabu	10.00–18.00</p>
+    <p>Jumat 10.00–18.00</p>
+    <p>Sabtu 10.00–20.00</p>
+    <p>Minggu 10.00–20.00</p>
+    <p>Senin 10.00–18.00</p>
+    <p>Selasa 10.00–18.00</p>
+</div>
+<br>
+
+    <!-- Footer -->
+    </footer> 
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 text-md-start text-center">
+                    <img src="img/logoAncol.png" alt="Logo" width="100" height="75">
+                    <h5>Haven of Wonder</h5>
+                </div>
+                <div class="col-md-4 text-md-start text-center">
+                    <h6><i class="bi bi-geo-alt"></i> Alamat</h6>
+                    <p>Jl. Lodan Timur No. 7, Ancol, Kecamatan Pademangan, Jakarta Utara, DKI Jakarta 14430.</p>
+                    <h6><i class="bi bi-envelope"></i> Email</h6>
+                <p><a href="mailto:costumercare@ancol.com" class="text-white">costumercare@ancol.com</a></p>
+                </div>
+                <div class="col-md-4 text-md-start text-center">
+                    <h6><i class="bi bi-telephone"></i> Nomor Telepon</h6>
+                    <p>0877-8222-2422</p>
+                    <h6><i class="bi bi-globe"></i> Sosial Media</h6>
+                    <a href="#" class="text-white me-2"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-2"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="text-white me-2"><i class="bi bi-youtube"></i></a>
+                    
+                    <!-- Foto Instagram yang Bisa Diklik -->
+                    <a href="https://www.instagram.com/ancoltamanimpian" target="_blank">
+                        <img src="img/instagram.png" alt="Instagram Ancol" width="30">
+                    </a>
+                    <a href="https://www.youtube.com/user/Ancoltamanimpian" target="_blank">
+                        <img src="img/youtube.png" alt="Youtube Ancol" width="40">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <footer class="text-center py-3">
+        <p>&copy; 2025 Ancol. Semua Hak Dilindungi.</p>
+    </footer>
+
+   <!-- Bootstrap JS & Custom JS -->
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+   <script src="js/jelajah.js"></script>
+   
+   </body>
+</html>

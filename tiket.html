@@ -1,0 +1,214 @@
+<html>
+    <head>
+        <title>Website Ancol - Tiket</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/tiket.css">
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/tiket.js"></script>
+    </head>
+    <body> 
+
+        <!-- Audio -->
+        <audio autoplay loop>
+            <source src="img/Dufan.mp3" type="audio/mp3">
+        </audio>
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+            <a class="navbar-brand" href="#">Ancol</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="tiketPromoDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Tiket & Promo
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="tiketPromoDropdown">
+                        <li><strong class="dropdown-header">Tiket</strong></li>
+                        <li><a class="dropdown-item" href="tiket.html">Tiket Domestik</a></li>
+                        <li><a class="dropdown-item" href="tiketforeigner.html">Foreigner Ticket</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="JelajahAncol.html">Jelajah</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">Tentang Kami</a></li>
+                </ul>
+            </div> 
+            </div>
+        </nav>
+
+        <!-- Content Section -->
+        <div class="container mt-5">
+            <h2 class="fw-bold">Harga Tiket</h2>
+            <p>Informasi harga tiket masuk ke Ancol dan berbagai promo menarik.</p>
+            
+            <h2 class="fw-bold">Tiket - Domestik</h2>
+            <div class="row">
+            <div class="col-md-6">
+                <h4>Tiket Regular - Domestik</h4>
+                <div class="card p-3 mb-3">
+                    <img src="img/logoAncol.png" alt="Ancol" height="35" width="50">
+                    <span>Ancol - Regular</span>
+                    <button class="btn btn-primary" id="beliTiketBtn">Beli Tiket</button>
+                </div>
+                <div class="card p-3 mb-3">
+                    <img src="img/logodufan.png" alt="Dufan" height="35" width="65">
+                    <span>Dufan Ancol - Regular</span>
+                    <button class="btn btn-primary" id="beliTiketBtn">Beli Tiket</button>
+                </div>
+                <div class="card p-3 mb-3">
+                    <img src="img/LogoSeaworld.png" alt="Sea World" height="45" width="60">
+                    <span>Sea World Ancol - Regular</span>
+                    <button class="btn btn-primary" id="beliTiketBtn">Beli Tiket</button>
+                </div>
+                <div class="card p-3 mb-3">
+                    <img src="img/logosamudra.png" alt="Samudra" height="45" width="60">
+                    <span>Sea World Ancol - Regular</span>
+                    <button class="btn btn-primary" id="beliTiketBtn">Beli Tiket</button>
+                </div>
+                <div class="card p-3 mb-3">
+                    <img src="img/logoatlantis.png" alt="Atlantis" height="45" width="60">
+                    <span>Sea World Ancol - Regular</span>
+                    <button class="btn btn-primary" id="beliTiketBtn">Beli Tiket</button>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <h4>Annual Pass - Domestik</h4>
+                <div class="card p-3 mb-3">
+                    <img src="img/logoAncol.png" alt="Ancol" height="35" width="50">
+                    <span>Tiket Masuk Ancol - Annual Pass</span>
+                    <a href="#" class="btn btn-primary">Beli Tiket</a>
+                </div>
+                <div class="card p-3 mb-3">
+                    <img src="img/logodufan.png" alt="Dufan" height="35" width="65">
+                    <span>Dufan Ancol - Annual Pass</span>
+                    <a href="#" class="btn btn-primary">Beli Tiket</a>
+                </div>
+                <div class="card p-3 mb-3">
+                    <img src="img/LogoSeaworld.png" alt="Sea World" height="45" width="60">
+                    <span>Sea World Ancol - Annual Pass</span>
+                    <a href="#" class="btn btn-primary">Beli Tiket</a>
+                </div>
+                <div class="card p-3 mb-3">
+                    <img src="img/logosamudra.png" alt="Samudra" height="45" width="60">
+                    <span>Sea World Ancol - Regular</span>
+                    <button class="btn btn-primary" id="beliTiketBtn">Beli Tiket</button>
+                </div>
+                <div class="card p-3 mb-3">
+                    <img src="img/logoatlantis.png" alt="Atlantis" height="45" width="60">
+                    <span>Sea World Ancol - Regular</span>
+                    <button class="btn btn-primary" id="beliTiketBtn">Beli Tiket</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- Modal Form Pembelian -->
+        <div class="modal fade" id="pembelianModal" tabindex="-1" aria-labelledby="pembelianModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                <h5 class="modal-title" id="pembelianModalLabel">Form Pembelian Tiket</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                <!-- Form Pembelian -->
+                <form id="pembelianForm">
+                    <div class="mb-3">
+                    <label for="nama" class="form-label">Nama</label>
+                    <input type="text" class="form-control" id="nama" required>
+                    </div>
+                    <div class="mb-3">
+                    <label for="jenisKelamin" class="form-label">Jenis Kelamin</label>
+                    <select class="form-select" id="jenisKelamin" required>
+                        <option value="">Pilih Jenis Kelamin</option>
+                        <option value="Laki-laki">Laki-laki</option>
+                        <option value="Perempuan">Perempuan</option>
+                    </select>
+                    </div>
+                    <div class="mb-3">
+                    <label for="domisili" class="form-label">Domisili</label>
+                    <input type="text" class="form-control" id="domisili" required>
+                    </div>
+                    <div class="mb-3">
+                    <label for="jenisTiket" class="form-label">Pilih Tiket</label>
+                    <select class="form-select" id="jenisTiket" required>
+                        <option value="">Pilih Jenis Tiket</option>
+                        <optgroup label="Regular">
+                            <option value="Ancol-Regular">Ancol - Regular</option>
+                            <option value="Dufan-Regular">Dufan - Regular</option>
+                            <option value="Seaworld-Regular">Seaworld - Regular</option>
+                            <option value="Samudra-Ancol">Samudra Ancol - Regular</option>
+                            <Option value="Atlantis-Ancol">Atlantis Ancol - Regular</Option>
+                        </optgroup>
+                        <optgroup label="Annual Pass">
+                            <option value="Ancol-Annual">Ancol - Annual Pass</option>
+                            <option value="Dufan-Annual">Dufan - Annual Pass</option>
+                            <option value="Seaworld-Annual">Seaworld - Annual Pass</option>
+                            <option value="Samudra-Ancol">Samudra Ancol - Annual Pass</option>
+                            <Option value="Atlantis-Ancol">Atlantis Ancol - Annual Pass</Option>
+                        </optgroup>
+                    </select>
+                    
+                    </div>
+                    <div class="mb-3">
+                    <label for="hari" class="form-label">Pilih Hari</label>
+                    <select class="form-select" id="hari" required>
+                        <option value="">Pilih Hari</option>
+                        <option value="weekday">Weekday</option>
+                        <option value="weekend">Weekend</option>
+                    </select>
+                    </div>
+                    <div class="mb-3">
+                    <label for="hargaTiket" class="form-label">Harga Tiket</label>
+                    <input type="text" class="form-control" id="hargaTiket" disabled>
+
+                    </div>
+                    <button type="submit" class="btn btn-primary">Kirim Pembelian</button>
+                </form>
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <!-- Footer Utama -->
+        <footer class="bg-dark text-white py-4">
+            <div class="container">
+            <div class="row">
+                <div class="col-md-4 text-md-start text-center">
+                    <img src="img/logoAncol.png" alt="Logo" width="100" height="75">
+                    <h5>Haven of Wonder</h5>
+                </div>
+                <div class="col-md-4 text-md-start text-center">
+                    <h6><i class="bi bi-geo-alt"></i> Alamat</h6>
+                    <p>Jl. Lodan Timur No. 7, Ancol, Kecamatan Pademangan, Jakarta Utara, DKI Jakarta 14430.</p>
+                    <h6><i class="bi bi-envelope"></i> Email</h6>
+                    <p><a href="mailto:costumercare@ancol.com" class="text-white">costumercare@ancol.com</a></p>
+                </div>
+                <div class="col-md-4 text-md-start text-center">
+                    <h6><i class="bi bi-telephone"></i> Nomor Telepon</h6>
+                    <p>0877-8222-2422</p>
+                    <h6><i class="bi bi-globe"></i> Sosial Media</h6>
+                    <!-- Foto Instagram yang Bisa Diklik -->
+                    <a href="https://www.instagram.com/ancoltamanimpian" target="_blank">
+                        <img src="img/instagram.png" alt="Instagram Ancol" width="30">
+                    </a>
+                    <a href="https://www.youtube.com/user/Ancoltamanimpian" target="_blank">
+                        <img src="img/youtube.png" alt="Youtube Ancol" width="40">
+                    </a>
+                </div>
+            </div>
+            </div>
+        </footer>
+ 
+        <!-- Footer Copyright -->
+        <footer class="text-center py-3">
+            <p>&copy; 2025 Ancol. Semua Hak Dilindungi.</p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,127 @@
+/* Hero Section Styling */
+.hero-section {
+    background: linear-gradient(to right, #e0cdf0, #b0d4f7);
+    padding: 50px 20px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 0 0 50px 50px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.08);
+    animation: fadeInHero 1.5s ease-in-out;
+}
+
+@keyframes fadeInHero {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Navbar Styling */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+    background: #e3f2fd;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    padding-top: 70px;
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: #5d6770;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.navbar-nav .nav-link {
+    font-size: 18px;
+    color: #5d6770;
+    padding: 10px 15px;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: all 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    background: #cfe2f3;
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Content Section & Card Styling */
+.content-section {
+    padding: 50px 0;
+}
+
+.ticket-container { /* If you're using ticket cards, keep this */
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+    animation: slideUpContainer 1.2s ease-in-out;
+}
+
+@keyframes slideUpContainer {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profil-section {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Bayangan lebih tebal */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transisi untuk hover */
+}
+
+.profil-section:hover {
+    transform: translateY(-5px); /* Sedikit naik saat dihover */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2); /* Bayangan lebih tebal saat dihover */
+}
+
+/* Footer Styling */
+footer {
+    background: #333;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 1.2em;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .ticket-card { /* If you're using ticket cards, keep this */
+        width: 90%;
+        height: auto;
+    }
+
+    .exploration-box { /* If you're using exploration boxes, keep this */
+        max-width: 90%;
+    }
+}

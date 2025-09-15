@@ -1,0 +1,253 @@
+<html>
+    <head>
+        <title>Website Ancol - Beranda</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/index.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+        <script src="js/script.js"></script>
+    </head>
+    <body>
+    <!-- Audio -->
+    <audio autoplay loop>
+        <source src="img/Dufan.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#">Ancol</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tiket.html">Tiket</a></li>
+                    <li class="nav-item"><a class="nav-link" href="JelajahAncol.html">Jelajah</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Tentang Kami</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<br>
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <h1>Selamat Datang di Ancol</h1>
+        <p>Tempat rekreasi terbaik untuk keluarga dan teman.</p>
+    </div>
+    <br>
+    <!-- Slider Section -->
+    <div class="swiper-container">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="img/dufan1.jpg" width="1300" height="700" alt="Dufan 2"></div>
+            <div class="swiper-slide"><img src="img/dufan3.jpg" width="1300" height="700" alt="Dufan 3"></div>
+            <div class="swiper-slide"><img src="img/dufan4.jpg" width="1300" height="700" alt="Dufan 4"></div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper('.swiper-container', {
+            loop: true,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+    </script>
+    <br><br><br><br><br><br><br>
+    <!-- Ticket Section -->
+    <div class="ticket-container">
+        <div class="ticket-card">
+            <h3>Tiket Domestik</h3>
+            <hr>
+            <p><b>Tickets for domestic visitors</b></p>
+            <a href="tiket.html">Buy Ticket</a>
+        </div>
+
+        <div class="ticket-card">
+            <h3>Tiket Foreigner</h3>
+            <hr>
+            <p><b>Tickets for foreign visitors</b></p>
+            <a href="tiketforeigner.html">Buy Ticket</a>
+        </div>
+    </div>
+
+    <section class="exploration-section">
+        <h2 class="text-center mb-4">Jelajah dan Rekreasi</h2>
+        <div class="container d-flex justify-content-around">
+            <div class="exploration-box">
+                <img src="img/AncolJOP.jpg" height="100" width="100" alt="Pantai Ancol">
+                <div class="box-content">
+                    <h3>Pantai Ancol</h3>
+                    <p>Jam Operasional: 06.00 - 24.00</p>
+                    <p>Tiket Masuk: Rp 35.000</p>
+                </div>
+            </div>
+            <div class="exploration-box">
+                <img src="img/DufanJOP.jpg" height="100" width="100" alt="Dufan Ancol">
+                <div class="box-content">
+                    <h3>Dufan Ancol</h3>
+                    <p><b>Jam Operasional :</b></p>
+                    <p>Weekday 10.00 - 18.00</p>
+                    <p>Weekend 10.00 - 20.00</p><br>
+                    <p><b>Tiket Masuk :</b></p>
+                    <p>Weekday : 275.000</p>
+                    <p>Weekend : 400.000</p>
+                </div>
+            </div>
+            <div class="exploration-box">
+                <img src="img/SeaworldJOP.jpeg" height="100" width="100" alt="Sea World">
+                <div class="box-content">
+                    <h3>Sea World Ancol</h3>
+                    <p>Jam Operasional: 09.00 - 16.30</p>
+                    <p>Tiket Masuk: Rp 120.000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Google Maps -->
+    <section class="map-section">
+        <h2 class="text-center my-4">Lokasi Ancol</h2>
+        <div class="container d-flex justify-content-center">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31730.524985736757!2d106.82952039999999!3d-6.1254307!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f55b0996b4c1%3A0x7e82cd23aefaf891!2sAncol%20Taman%20Impian!5e0!3m2!1sen!2sid!4v1707731087209!5m2!1sen!2sid" 
+                width="100%" 
+                height="500" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+    <br><hr>
+    <main>
+        <h2><center>Tempat Rekreasi Pilihan</center></h2>
+        <div class="gallery-container text-center">
+            <div class="gallery-item">
+                <img src="img/faunaland.jpg" alt="Faunaland">
+                <h2>Faunaland</h2>
+                <p>Kebun binatang dengan konsep Papua yang memiliki berbagai satwa unik dan eksotis.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/atlantisWtrAdvn.jpg" alt="Atlantis Water Adventure">
+                <h2>Atlantis Water Adventure</h2>
+                <p>Waterpark dengan kolam ombak, seluncuran, dan area bermain air.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/ecopark.jpg" alt="Ecopark">
+                <h2>Allianz Ecopark</h2>
+                <p>Ruang hijau terbuka dengan berbagai aktivitas alam dan edukasi lingkungan.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/synphnyofthesea.jpg" alt="Symphony of The Sea">
+                <h2>Symphony of The Sea</h2>
+                <p>Area tepi pantai yang menawarkan spot foto Instagrammable dan tempat pertunjukan seni.</p>
+            </div>
+        </div>
+    </main>
+    
+    <main>
+        <h2><center>Wahana Seru Yang Wajib Dicoba</center></h2>
+        <div class="gallery-container text-center">
+            <div class="gallery-item">
+                <img src="img/halilintar.jpg" alt="Halilintar">
+                <h2>Roller Coaster</h2>
+                <p>Roller coaster yang memacu adrenalin dengan tikungan dan putaran tajam.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/niagaragara.jpeg" alt="Niagara">
+                <h2>Niagara</h2>
+                <p>Wahana perahu yang meluncur deras melewati air terjun.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/ontanganting.jpg" alt="Ontang Anting">
+                <h2>Ontang Anting</h2>
+                <p>Wahana ayunan terbang yang memberikan sensasi melayang.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/hysteria.jpg" alt="Hysteria">
+                <h2>Hysteria</h2>
+                <p>Wahana yang akan membuat Anda terlempar ke atas dengan kecepatan tinggi.</p>
+            </div>
+        </div>
+    </main>    
+
+    <main>
+        <h2><center>Destinasi Populer</center></h2>
+        <div class="gallery-container text-center">
+            <div class="gallery-item">
+                <img src="img/antasenatunnel.jpg" alt="Antasena Tunnel">
+                <h2>Antasena Tunnel</h2>
+                <p>Antasena Tunnel adalah wahana yang memungkinkan Anda untuk merasakan sensasi berjalan di bawah laut.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/jellyfishaqrm.jpg" alt="Jellyfish Aquarium">
+                <h2>Jellyfish Aquarium</h2>
+                <p>Menikmati keindahan ubur-ubur yang bercahaya di dalam akuarium besar.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/touchpool.jpg" alt="Sea Theatre">
+                <h2>Touchpool</h2>
+                <p>Di Touchpool, Anda memiliki kesempatan untuk merasakan sentuhan langsung dengan berbagai jenis binatang laut, seperti ubur-ubur, kerang, dan bintang laut.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/mainaquarium.jpg" alt="Feeding Session">
+                <h2>Main Aquarium</h2>
+                <p>Main Aquarium adalah salah satu wahana utama di Sea World Ancol, di mana Anda dapat menyaksikan kehidupan laut dalam skala besar.</p>
+            </div>
+        </div>
+    </main>
+    <hr>
+    
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 text-md-start text-center">
+                    <img src="img/logoAncol.png" alt="Logo" width="100" height="75">
+                    <h5>Haven of Wonder</h5>
+                </div>
+                <div class="col-md-4 text-md-start text-center">
+                    <h6>Alamat</h6>
+                    <p>Jl. Lodan Timur No. 7, Ancol, Kecamatan Pademangan, Jakarta Utara, DKI Jakarta 14430.</p>
+                    <h6>Email</h6>
+                    <p><a href="mailto:costumercare@ancol.com" class="text-white">costumercare@ancol.com</a></p>
+                </div>
+                <div class="col-md-4 text-md-start text-center">
+                    <h6>Nomor Telepon</h6>
+                    <p>0877-8222-2422</p>
+                    <h6>Sosial Media</h6>
+                    <a href="https://www.instagram.com/ancoltamanimpian" target="_blank">
+                        <img src="img/instagram.png" alt="Instagram Ancol" width="30">
+                    </a>
+                    <a href="https://www.youtube.com/user/Ancoltamanimpian" target="_blank">
+                        <img src="img/youtube.png" alt="Youtube Ancol" width="40">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <footer class="text-center py-3">
+        <p>&copy; 2025 Ancol. Semua Hak Dilindungi.</p>
+    </footer>
+
+    <!-- Tambahkan Bootstrap dan Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
